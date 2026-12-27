@@ -34,7 +34,7 @@ python run_kits.py --help
 
 Blender 4+ is needed for renders; DXF/SVG export and costing run in plain Python.
 
-## Running it
+## Folder layout and fonts
 
 These scripts come from my working Keepsake folder, so they expect its layout: `05_3D_Models/`, `06_Production_Files/` and `07_Manufacturing/` next to the tools, and per-order `personalization.json` files. Paths like `C:\Users\you\...` are placeholders. Point `ROOT` in `costing.py`, `personalize.py` and `run_kits.py` at your own copy. Fonts aren't included. A few older kits still name Windows system fonts and are being moved to open-licence fonts.
 
