@@ -21,7 +21,7 @@ _All four images are Blender renders from these scripts, not photos._
 ## Quality gates I built in
 
 - **No part thinner than 2 mm:** an audit checks every finished cut outline, because thin slivers snap.
-- **Text at least 9.5 mm tall,** so engraving stays readable.
+- **A minimum text height** (6 mm by default, 9.5 mm capitals on premium kits), so engraving stays readable.
 - **Colour from real materials only.** No paint, and no helper lights that make a material look like a colour it isn't.
 - **Honest renders.** A render check stops fake bounce cards and reflectors from flattering a product.
 
@@ -33,6 +33,10 @@ python run_kits.py --help
 ```
 
 Blender 4+ is needed for renders; DXF/SVG export and costing run in plain Python.
+
+## Running it
+
+These scripts come from my working Keepsake folder, so they expect its layout: `05_3D_Models/`, `06_Production_Files/` and `07_Manufacturing/` next to the tools, and per-order `personalization.json` files. Paths like `C:\Users\you\...` are placeholders. Point `ROOT` in `costing.py`, `personalize.py` and `run_kits.py` at your own copy. Fonts aren't included. A few older kits still name Windows system fonts and are being moved to open-licence fonts.
 
 ## Who wrote what
 
