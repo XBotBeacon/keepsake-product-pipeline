@@ -1,0 +1,6 @@
+shapely
+numpy
+scipy
+ezdxf
+Pillow
+# Renders need Blender (bpy/mathutils come with it)
